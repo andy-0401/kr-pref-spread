@@ -1,64 +1,64 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-21",
   "time": "15:40",
   "type": "close",
   "note": "장 마감 종가 기준 확정값입니다.",
-  "updated_at": "2026-12-18T15:40:00+09:00",
+  "updated_at": "2026-12-21T15:40:00+09:00",
   "common": {
     "name": "삼성전자",
     "code": "005930",
-    "close": 178100,
-    "change": -900,
-    "change_pct": -0.5
+    "close": 185900,
+    "change": 7800,
+    "change_pct": 4.38
   },
   "pref": {
     "name": "삼성전자우",
     "code": "005935",
-    "close": 152500,
-    "change": 0,
-    "change_pct": 0.0
+    "close": 161100,
+    "change": 8600,
+    "change_pct": 5.64
   },
   "spread": {
-    "value": 14.37,
-    "prev": 14.8,
-    "diff": -0.43,
-    "gap_krw": 25600
+    "value": 13.34,
+    "prev": 14.37,
+    "diff": -1.03,
+    "gap_krw": 24800
   },
   "percentile": {
     "y3": {
       "label": "3년",
-      "pct": 3.2,
-      "rarer": 97,
+      "pct": 0.3,
+      "rarer": 100,
       "mean": 21.5,
       "median": 19.1,
       "min": 13.3,
       "max": 37.5,
-      "z": -1.23,
-      "n": 729,
-      "start": "2023-12-19"
+      "z": -1.41,
+      "n": 727,
+      "start": "2023-12-22"
     },
     "y5": {
       "label": "5년",
-      "pct": 27.4,
-      "rarer": 73,
+      "pct": 25.2,
+      "rarer": 75,
       "mean": 17.8,
       "median": 17.6,
       "min": 5.6,
       "max": 37.5,
-      "z": -0.5,
-      "n": 1220,
-      "start": "2021-12-20"
+      "z": -0.65,
+      "n": 1219,
+      "start": "2021-12-22"
     },
     "all": {
       "label": "전체",
-      "pct": 14.5,
-      "rarer": 85,
+      "pct": 12.8,
+      "rarer": 87,
       "mean": 23.3,
       "median": 21.4,
       "min": 4.8,
       "max": 45.8,
-      "z": -0.96,
-      "n": 5242,
+      "z": -1.07,
+      "n": 5243,
       "start": "2005-09-29"
     }
   },
