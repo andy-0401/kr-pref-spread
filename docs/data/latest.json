@@ -7,57 +7,57 @@
   "common": {
     "name": "삼성전자",
     "code": "005930",
-    "close": 184600,
-    "change": 3800,
-    "change_pct": 2.1
+    "close": 183700,
+    "change": 2900,
+    "change_pct": 1.6
   },
   "pref": {
     "name": "삼성전자우",
     "code": "005935",
-    "close": 157300,
-    "change": 2500,
-    "change_pct": 1.61
+    "close": 157000,
+    "change": 2200,
+    "change_pct": 1.42
   },
   "spread": {
-    "value": 14.79,
+    "value": 14.53,
     "prev": 14.38,
-    "diff": 0.41,
-    "gap_krw": 27300
+    "diff": 0.15,
+    "gap_krw": 26700
   },
   "percentile": {
     "y3": {
       "label": "3년",
-      "pct": 5.1,
-      "rarer": 95,
+      "pct": 4.1,
+      "rarer": 96,
       "mean": 21.4,
       "median": 19.0,
       "min": 13.0,
       "max": 37.5,
-      "z": -1.15,
+      "z": -1.19,
       "n": 729,
       "start": "2023-12-26"
     },
     "y5": {
       "label": "5년",
-      "pct": 28.6,
-      "rarer": 71,
+      "pct": 27.6,
+      "rarer": 72,
       "mean": 17.8,
       "median": 17.6,
       "min": 5.6,
       "max": 37.5,
-      "z": -0.44,
+      "z": -0.48,
       "n": 1219,
       "start": "2021-12-27"
     },
     "all": {
       "label": "전체",
-      "pct": 15.4,
+      "pct": 14.8,
       "rarer": 85,
       "mean": 23.3,
       "median": 21.4,
       "min": 4.8,
       "max": 45.8,
-      "z": -0.91,
+      "z": -0.94,
       "n": 5246,
       "start": "2005-09-29"
     }
